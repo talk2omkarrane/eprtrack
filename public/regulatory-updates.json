@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-11-26",
+  "lastReviewed": "2026-12-26",
   "items": [
     {
       "id": "2026-gsr237e",
@@ -34,6 +34,24 @@
       "summary": "The old plastic packaging portal was discontinued and data transferred to the Common EPR Portal.",
       "action": "Compare migrated records against your previous records and report any discrepancies through the Common EPR Portal.",
       "source": "https://eprplastic.cpcb.gov.in/"
+    },
+    {
+      "id": "2026-cpcb-common-epr-registration-transaction-notice",
+      "date": "2026-08-27",
+      "type": "CPCB operational notice",
+      "title": "Mandatory Common EPR Portal registration and transaction reporting",
+      "roles": [
+        "producer",
+        "importer",
+        "brand-owner",
+        "manufacturer",
+        "seller",
+        "plastic-waste-processor"
+      ],
+      "categories": [],
+      "summary": "CPCB public notice requires covered entities under clauses 6.1 and 6.2 of the PWM EPR Guidelines to register on the Common EPR Portal and states that recording purchase/sale transactions with unregistered entities will be discontinued, except applicable micro and small Brand Owner and PWP transactions.",
+      "action": "Verify your entity and relevant suppliers/buyers are registered on the Common EPR Portal, check migrated account details, and ensure transactions are recorded in accordance with the notice. Confirm the exception and applicability to your entity with CPCB before relying on it.",
+      "source": "https://chocmms.nic.in/SPCB_DOCUMENTS/PWPsPublicnotice.pdf"
     }
   ]
 }
